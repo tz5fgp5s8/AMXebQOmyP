@@ -1,0 +1,19 @@
+import random
+
+words = ["apple", "banana", "orange", "grape", "kiwi"]
+chosen_word = random.choice(words)
+print("The chosen word is: ", chosen_word)
+
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+print("Shuffled numbers: ", numbers)
+
+dice_roll = random.randint(1, 6)
+print("You rolled a", dice_roll)
+
+students = {"Alice": 20, "Bob": 22, "Charlie": 23}
+random_student = random.choice(list(students.keys()))
+print("Random student: ", random_student)
+
+lottery_numbers = random.sample(range(1, 50), 6)
+print("Winning lottery numbers: ", lottery_numbers)
